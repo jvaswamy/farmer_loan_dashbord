@@ -8,40 +8,6 @@ from datetime import datetime
 
 st.set_page_config(page_title="BharatKredit AI", layout="wide")
 
-# Scrolling text at top
-st.markdown("""
-<style>
-.scroll-bar {
-    background: #1a5f2a;
-    color: white;
-    padding: 10px 0;
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 1rem;
-}
-.scroll-bar marquee {
-    font-family: inherit;
-}
-/* Apply Loan and action buttons - green */
-.stButton > button {
-    background-color: #1a5f2a !important;
-    color: white !important;
-    font-weight: 600;
-    border: none;
-}
-.stButton > button:hover {
-    background-color: #2d8a3e !important;
-    color: white !important;
-}
-</style>
-<div class="scroll-bar">
-<marquee behavior="scroll" direction="left" scrollamount="6">Sri Venkateswara College of Engineering , Tirupati.</marquee>
-</div>
-""", unsafe_allow_html=True)
-
-# Banner image
-banner_path = r"C:\Users\venky\.cursor\projects\d-formar\assets\c__Users_venky_AppData_Roaming_Cursor_User_workspaceStorage_897382985b36f1eacda640bff6eb0391_images_image-442e88d3-cf9e-43f2-8f19-f16d8b9c3f9b.png"
-st.image(banner_path, use_container_width=True)
 
 # -----------------------------
 # DATABASE
